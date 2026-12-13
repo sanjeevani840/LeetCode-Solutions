@@ -30,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0455-assign-cookies) |
+## Math
+|  |
+| ------- |
+| [0507-perfect-number](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0507-perfect-number) |
 <!---LeetCode Topics End-->
