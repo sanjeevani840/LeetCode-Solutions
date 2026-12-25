@@ -12,16 +12,16 @@
 
 class Solution {
 public:
-    ListNode* reverseList(ListNode* head) {
-           ListNode* node=nullptr;
+ListNode*reverseHelper(ListNode*head,ListNode*node){
+    if(head==nullptr)return node;
 
-           while(head!=nullptr){
-            ListNode*temp=head->next;
+ ListNode*temp=head->next;
             head->next=node;
-            node=head;
-            head=temp;
-           }
-           return node;
-           
+           return reverseHelper(temp,head);
+
+}
+    ListNode* reverseList(ListNode* head) {
+          return reverseHelper(head,nullptr); 
+
     }
 };
