@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -26,11 +27,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
@@ -60,4 +63,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/sanjeevani840/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
