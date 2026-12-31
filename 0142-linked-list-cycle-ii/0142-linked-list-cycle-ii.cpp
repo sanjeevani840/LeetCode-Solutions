@@ -9,13 +9,26 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-        unordered_set<ListNode*> hashset;
-        ListNode* curr=head;
-        while(curr!=nullptr){
-         if(hashset.find(curr)!=hashset.end())return curr;
-            hashset.insert(curr);  
-            curr=curr->next; 
+       ListNode* slow=head;
+       ListNode*fast = head;
+       int flag=0;
+if( head==nullptr||head->next == nullptr )return nullptr;
+       while(fast->next!=nullptr && fast->next->next!=nullptr){
+        fast=fast->next->next;
+        slow=slow->next;
+        if(slow==fast){
+            flag=1;
+            break;
         }
+       }
+       slow=head;
+       if(flag==1){
+while(slow!=fast){
+        slow=slow->next;
+        fast=fast->next;
+       }
+       return fast;
+       }
        return nullptr;
     }
 };
